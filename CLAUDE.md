@@ -25,7 +25,7 @@
 | `guides/` | 온라인 가이드 9개 (2026-11-22 모두 작성). 캡처는 `guides/images/` (1곳) | 예 |
 | `pre-course-notice.md` | 사전 안내 (12/2 배포, 2026-11-22 작성) | 예 |
 | `help/` | 도움말 3개: 막혔을 때 모음 · 다른 AI 코딩 도구 대응 · Windows 메모 (가이드를 모아 가리킴, RULES §4) | 예 |
-| `kits/` | 지시문 킷 (상위 프로젝트 `docs/4-3/kits/`의 사본) | 예 |
+| `kits/` | 프롬프트 킷 (상위 프로젝트 `docs/4-3/kits/`의 사본) | 예 |
 | `worksheet-template/` | 워크시트 원본 · 텍스트 이력서 양식 · 백유림 작성 예(상위 프로젝트 `docs/4-3/worksheet/`의 사본)와 시작 안내. 학생은 github.com 화면에서 열어 복사 · 내려받기 | 아니오 (저장소 화면에서 봄) |
 | `_context/` | 작성 규칙, 교재↔자료실 매칭표(강사용 상태 추적), 가이드 목록, 점검 · 동기화 스크립트 | 아니오 (저장소에는 공개) |
 
@@ -47,7 +47,7 @@
 
 ## 교재가 바뀌었을 때
 
-상위 프로젝트(`../docs/4-3/`)가 원고 · 워크시트 · 이력서 양식 · 작성 예 · 킷의 원본입니다. 바뀌면 저장소 맨 위에서 `sh _context/sync-from-textbook.sh`를 실행해 사본을 다시 복사하고 점검합니다. 다시 조판해 쪽이 바뀌면 `README.md` · `_context/TEXTBOOK_HUB_MAP.md` · `_context/guides.json`의 쪽을 함께 고칩니다(쪽 찾기: `node ../docs/4-3/print/_find.mjs "<절 제목>" …`).
+상위 프로젝트(`../docs/4-3/`)가 원고 · 워크시트 · 이력서 양식 · 작성 예 · 프롬프트 킷의 원본입니다. 바뀌면 저장소 맨 위에서 `sh _context/sync-from-textbook.sh`를 실행해 사본을 다시 복사하고 점검합니다. 다시 조판해 쪽이 바뀌면 `README.md` · `_context/TEXTBOOK_HUB_MAP.md` · `_context/guides.json`의 쪽을 함께 고칩니다(쪽 찾기: `node ../docs/4-3/print/_find.mjs "<절 제목>" …`).
 
 ## 공개 상태
 

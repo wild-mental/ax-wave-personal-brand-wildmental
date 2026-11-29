@@ -6,7 +6,7 @@
 - 「교재 쪽」은 그 절이 시작하는 쪽입니다.
 - 「함께 쓰는 자료」 열은 그 절에서 같이 여는 것입니다.
   - **워크시트:** 내 작업 폴더의 `worksheet.md`에서 그 이름의 칸을 엽니다.
-  - **킷:** 지시문 킷에서 그 이름의 지시문을 복사합니다.
+  - **프롬프트 킷:** 교재에서 「지시문 킷」이라고 부르는 자료입니다. 그 이름의 지시문을 복사합니다.
 - 도구 화면은 자주 바뀝니다. 교재의 부록 A로 흐름을 잡고, 실제 버튼 위치는 여기서 확인하세요.
 - 실습 중에 막히면 [막혔을 때 모음](help/stuck-guide.md)부터 보세요.
 
@@ -33,7 +33,7 @@
 |---|---|---|---|
 | 3 · 49 | 텍스트 이력서 양식과 작성 예 | 수업 전 (사전 과제) | [텍스트 이력서 양식][resume-template]을 내려받아 작업 폴더에 `resume.md`로 저장. 작성 예는 [백유림 텍스트 이력서][resume-example](가상 인물) ([작성 가이드](guides/text-resume-guide.md)) |
 | 9 · 49 · 50 | 워크시트 원본 | Day 1~3 | [worksheet.md][ws]를 내 **Private** 저장소 `personal-brand-site`에 옮겨 두고 작업 폴더로 내려받아 채움 ([시작하는 법][ws-start] · 교재 부록 A-1) |
-| 3 · 9~47 · 49 | 지시문 킷 | Day 1~3 | [Claude Code 지시문 킷][kit] — 교재 [실습 안내]에 나오는 지시문 17개의 전체 문장 |
+| 3 · 9~47 · 49 | 프롬프트 킷 | Day 1~3 | [Claude Code 프롬프트 킷][kit] — 교재 [실습 안내]에 나오는 지시문 17개의 전체 문장 |
 | — | 중심 예제 백유림의 개인 브랜드 사이트 | Day 1~3 | 백유림 데모 사이트(중심 예제, 교육용 가상 인물): [baek-yurim-demo.vercel.app](https://baek-yurim-demo.vercel.app) |
 
 교재와 이 자료실의 중심 예제 **백유림**은 수업을 위해 만든 **가상 인물**입니다. 이름 · 소속 · 경력 · 수치는 모두 지어낸 것이고, 사진은 생성 이미지입니다.
@@ -54,8 +54,8 @@
 
 | 교재 절 | 교재 쪽 | 온라인 가이드 | 함께 쓰는 자료 |
 |---|---|---|---|
-| 부록 A-1 | 50 | [작업 폴더와 비공개 저장소 준비 가이드](guides/workspace-repo-setup-guide.md) | [워크시트][ws] 원본 · [킷][kit] 「작업 폴더 준비 지시문」 |
-| 부록 A-2 | 51 | [Claude Code 사이트 제작 가이드](guides/claude-code-site-guide.md) | [킷][kit] 맨 위 「모든 지시문에 공통으로 지킬 것」 |
+| 부록 A-1 | 50 | [작업 폴더와 비공개 저장소 준비 가이드](guides/workspace-repo-setup-guide.md) | [워크시트][ws] 원본 · [프롬프트 킷][kit] 「작업 폴더 준비 지시문」 |
+| 부록 A-2 | 51 | [Claude Code 사이트 제작 가이드](guides/claude-code-site-guide.md) | [프롬프트 킷][kit] 맨 위 「모든 지시문에 공통으로 지킬 것」 |
 | 부록 A-3 | 51 | [움직임 넣기 가이드](guides/motion-guide.md) | 브라우저로 열어 보기 · 휴대폰 화면 보기 · 동작 줄이기 확인 |
 | 부록 A-4 | 51 | [공개와 배포 가이드](guides/publish-deploy-guide.md) | 시크릿 창 · 휴대폰으로 공개 주소 확인 |
 | 부록 A-5 | 52 | [룩앤필과 이미지 가이드](guides/lookfeel-image-guide.md) | 이미지 생성 AI · '생성 이미지' 표기 |
@@ -65,26 +65,26 @@
 | 교재 절 | 교재 쪽 | 온라인 가이드 | 함께 쓰는 자료 |
 |---|---|---|---|
 | 사전 과제 | 3 | [텍스트 이력서 작성 가이드](guides/text-resume-guide.md) | [텍스트 이력서 양식][resume-template] · [백유림 작성 예][resume-example] |
-| 1.1 | 8 | [작업 폴더와 비공개 저장소 준비 가이드](guides/workspace-repo-setup-guide.md) | [워크시트][ws] 원본 · [킷][kit] 「작업 폴더 준비 지시문」 |
+| 1.1 | 8 | [작업 폴더와 비공개 저장소 준비 가이드](guides/workspace-repo-setup-guide.md) | [워크시트][ws] 원본 · [프롬프트 킷][kit] 「작업 폴더 준비 지시문」 |
 | 1.2 | 10 | — | 참고 사례 [PBJ Working](https://www.pbjworking.com/) |
-| 1.3 | 11 | [텍스트 이력서 작성 가이드](guides/text-resume-guide.md) | [워크시트][ws] 「자기 이해 노트」 · [킷][kit] 「자기 이해 질문 지시문」 |
-| 1.4 | 13 | — | [워크시트][ws] 「상품으로서의 나」 · [킷][kit] 「상품으로서의 나 점검 지시문」 |
-| 1.5 | 14 | [슬로건과 근거자료 가이드](guides/slogan-evidence-guide.md) | [워크시트][ws] 「계층별 슬로건 표」 · [킷][kit] 「슬로건 후보 지시문」 |
-| 1.6 | 17 | [슬로건과 근거자료 가이드](guides/slogan-evidence-guide.md) | [워크시트][ws] 「근거자료 연결표」 · [킷][kit] 「근거자료 연결 지시문」 |
+| 1.3 | 11 | [텍스트 이력서 작성 가이드](guides/text-resume-guide.md) | [워크시트][ws] 「자기 이해 노트」 · [프롬프트 킷][kit] 「자기 이해 질문 지시문」 |
+| 1.4 | 13 | — | [워크시트][ws] 「상품으로서의 나」 · [프롬프트 킷][kit] 「상품으로서의 나 점검 지시문」 |
+| 1.5 | 14 | [슬로건과 근거자료 가이드](guides/slogan-evidence-guide.md) | [워크시트][ws] 「계층별 슬로건 표」 · [프롬프트 킷][kit] 「슬로건 후보 지시문」 |
+| 1.6 | 17 | [슬로건과 근거자료 가이드](guides/slogan-evidence-guide.md) | [워크시트][ws] 「근거자료 연결표」 · [프롬프트 킷][kit] 「근거자료 연결 지시문」 |
 | 1.7 | 22 | — | [워크시트][ws] 「청자와 관계 카드」 (지시문 없이 직접 씀, 짝 확인) |
-| 1.8 | 23 | [순서와 시각화 전략 가이드](guides/order-visual-strategy-guide.md) | [워크시트][ws] 「순서와 시각화 전략표」 · [킷][kit] 「순서와 시각화 전략 점검 지시문」 |
-| 1.9 | 25 | [작업 폴더와 비공개 저장소 준비 가이드](guides/workspace-repo-setup-guide.md) | [워크시트][ws] 「Day 1 뼈대 페이지」 · [킷][kit] 「뼈대 페이지 지시문」 · 나만의 DESIGN.md · 하루를 마칠 때 저장소에 올리기 |
+| 1.8 | 23 | [순서와 시각화 전략 가이드](guides/order-visual-strategy-guide.md) | [워크시트][ws] 「순서와 시각화 전략표」 · [프롬프트 킷][kit] 「순서와 시각화 전략 점검 지시문」 |
+| 1.9 | 25 | [작업 폴더와 비공개 저장소 준비 가이드](guides/workspace-repo-setup-guide.md) | [워크시트][ws] 「Day 1 뼈대 페이지」 · [프롬프트 킷][kit] 「뼈대 페이지 지시문」 · 나만의 DESIGN.md · 하루를 마칠 때 저장소에 올리기 |
 
 ### Day 2 · 12/10 (목) — Part 2 브랜드 사이트를 만들며 시각화 강화하기
 
 | 교재 절 | 교재 쪽 | 온라인 가이드 | 함께 쓰는 자료 |
 |---|---|---|---|
 | 2.1 | 28 | — | 어제의 산출물이 오늘 사이트의 어느 자리가 되는지 보기 |
-| 2.2 | 29 | [Claude Code 사이트 제작 가이드](guides/claude-code-site-guide.md) | [워크시트][ws] 「사이트 첫 화면」 · [킷][kit] 「첫 화면 지시문」 |
-| 2.3 | 30 | [룩앤필과 이미지 가이드](guides/lookfeel-image-guide.md) | [워크시트][ws] 「룩앤필 설정」 · [킷][kit] 「룩앤필 지시문」 |
-| 2.4 | 33 | [룩앤필과 이미지 가이드](guides/lookfeel-image-guide.md) | [워크시트][ws] 「미디어 제작 목록」 · [킷][kit] 「이미지 넣기 지시문」 · 「근거자료 블록 지시문」 |
-| 2.5 | 35 | [움직임 넣기 가이드](guides/motion-guide.md) | [워크시트][ws] 「세 가지 움직임」 · [킷][kit] 「미디어 재생 지시문」 |
-| 2.6 | 37 | [움직임 넣기 가이드](guides/motion-guide.md) | [워크시트][ws] 「세 가지 움직임」 · [킷][kit] 「스크롤 진입 지시문」 · 「자세히 열기 지시문」 |
+| 2.2 | 29 | [Claude Code 사이트 제작 가이드](guides/claude-code-site-guide.md) | [워크시트][ws] 「사이트 첫 화면」 · [프롬프트 킷][kit] 「첫 화면 지시문」 |
+| 2.3 | 30 | [룩앤필과 이미지 가이드](guides/lookfeel-image-guide.md) | [워크시트][ws] 「룩앤필 설정」 · [프롬프트 킷][kit] 「룩앤필 지시문」 |
+| 2.4 | 33 | [룩앤필과 이미지 가이드](guides/lookfeel-image-guide.md) | [워크시트][ws] 「미디어 제작 목록」 · [프롬프트 킷][kit] 「이미지 넣기 지시문」 · 「근거자료 블록 지시문」 |
+| 2.5 | 35 | [움직임 넣기 가이드](guides/motion-guide.md) | [워크시트][ws] 「세 가지 움직임」 · [프롬프트 킷][kit] 「미디어 재생 지시문」 |
+| 2.6 | 37 | [움직임 넣기 가이드](guides/motion-guide.md) | [워크시트][ws] 「세 가지 움직임」 · [프롬프트 킷][kit] 「스크롤 진입 지시문」 · 「자세히 열기 지시문」 |
 | 2.7 | 39 | [움직임 넣기 가이드](guides/motion-guide.md) | [워크시트][ws] 「동작 점검 기록」 · 짝 확인 · 하루를 마칠 때 저장소에 올리기 |
 
 ### Day 3 · 12/11 (금) — Part 3 공개하고 활동을 확장하기
@@ -92,10 +92,10 @@
 | 교재 절 | 교재 쪽 | 온라인 가이드 | 함께 쓰는 자료 |
 |---|---|---|---|
 | 3.1 | 41 | — | 오늘의 순서 보기 |
-| 3.2 | 42 | [공개와 배포 가이드](guides/publish-deploy-guide.md) | [워크시트][ws] 「CTA 문구」 · [킷][kit] 「CTA 지시문」 |
-| 3.3 | 44 | [공개와 배포 가이드](guides/publish-deploy-guide.md) | [워크시트][ws] 「공개 확인 기록」 · [킷][kit] 「Vercel 배포 지시문」 |
+| 3.2 | 42 | [공개와 배포 가이드](guides/publish-deploy-guide.md) | [워크시트][ws] 「CTA 문구」 · [프롬프트 킷][kit] 「CTA 지시문」 |
+| 3.3 | 44 | [공개와 배포 가이드](guides/publish-deploy-guide.md) | [워크시트][ws] 「공개 확인 기록」 · [프롬프트 킷][kit] 「Vercel 배포 지시문」 |
 | 3.4 | 45 | [콘텐츠 발행 가이드](guides/content-publishing-guide.md) | LinkedIn 게시물 예약 · 메일리 · LinkedIn 뉴스레터 · Substack의 가입과 예약 흐름 |
-| 3.5 | 46 | [콘텐츠 발행 가이드](guides/content-publishing-guide.md) | [워크시트][ws] 「4주 운영 메모」 · [킷][kit] 「글감 후보 지시문」 |
+| 3.5 | 46 | [콘텐츠 발행 가이드](guides/content-publishing-guide.md) | [워크시트][ws] 「4주 운영 메모」 · [프롬프트 킷][kit] 「글감 후보 지시문」 |
 | 3.6 | 47 | — | 공개 주소로 발표 · 하루를 마칠 때 저장소에 올리기 |
 
 ## 도움말
@@ -128,7 +128,8 @@
 
 | 날짜 | 바뀐 것 |
 |---|---|
-| 2026-11-22 | 자료실을 열었습니다. 교재 매칭표, 사전 안내, 온라인 가이드 9개, 도움말 3개(막혔을 때 모음 · 다른 AI 코딩 도구로 할 때 · Windows 사용자 메모), 워크시트 원본 · 텍스트 이력서 양식 · 백유림 작성 예, 지시문 킷을 올렸습니다 |
+| 2026-11-22 | 자료실을 열었습니다. 교재 매칭표, 사전 안내, 온라인 가이드 9개, 도움말 3개(막혔을 때 모음 · 다른 AI 코딩 도구로 할 때 · Windows 사용자 메모), 워크시트 원본 · 텍스트 이력서 양식 · 백유림 작성 예, 프롬프트 킷을 올렸습니다 |
+| 2026-11-30 | 지시문 전체 문장을 모은 자료의 이름을 「프롬프트 킷」으로 바꿨습니다. 교재의 「지시문 킷」과 같은 자료이고, 주소와 지시문 이름은 그대로입니다 |
 
 [ws]: https://github.com/wild-mental/ax-wave-personal-brand-wildmental/blob/main/worksheet-template/worksheet.md
 [ws-start]: https://github.com/wild-mental/ax-wave-personal-brand-wildmental/tree/main/worksheet-template

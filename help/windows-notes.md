@@ -81,7 +81,7 @@ Claude Code에 "index.html 을 index-before-projects.html 로 복사해 둬. 복
 
 ### 경로 표기
 
-가이드와 지시문 킷은 경로를 `images/profile.jpg`처럼 `/`로 씁니다. Windows 파일 탐색기 주소 표시줄에서는 같은 경로가 `\`로 나뉘어 보입니다.
+가이드와 프롬프트 킷은 경로를 `images/profile.jpg`처럼 `/`로 씁니다. Windows 파일 탐색기 주소 표시줄에서는 같은 경로가 `\`로 나뉘어 보입니다.
 
 | 가이드에 적힌 경로 | Windows 파일 탐색기에서 보이는 모습 (바탕 화면에 만든 경우) |
 |---|---|
