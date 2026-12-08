@@ -132,7 +132,7 @@
 |---|---|
 | 2026-11-22 | 자료실을 열었습니다. 교재 매칭표, 사전 안내, 온라인 가이드 9개, 도움말 3개(막혔을 때 모음 · 다른 AI 코딩 도구로 할 때 · Windows 사용자 메모), 워크시트 원본 · 텍스트 이력서 양식 · 백유림 작성 예, 프롬프트 킷을 올렸습니다 |
 | 2026-11-30 | 지시문 전체 문장을 모은 자료의 이름을 「프롬프트 킷」으로 바꿨습니다. 교재의 「지시문 킷」과 같은 자료이고, 주소와 지시문 이름은 그대로입니다 |
-| 2026-12-09 | 「[Day 1 오전 오후 작업 진행 가이드](day1-work-guide.md)」를 더했습니다. Day 1의 시각별 할 일, 오전 review-wild로 자기 객관화 문장 보내기, 오후 재료 모으기와 ask-wild로 구성 고민 보내기를 정리했습니다 |
+| 2026-12-09 | 「[Day 1 오전 오후 작업 진행 가이드](day1-work-guide.md)」를 더했습니다. Day 1의 시각별 할 일, 오전 review-wild로 자기 객관화 문장 3가지 이상의 버전 보내기, 오후 히스토리 및 증거자료를 샅샅이 뒤져 홍보용 재료를 확보하기와 ask-wild로 전략적인 고민 보내기를 정리했습니다 |
 
 [ws]: https://github.com/wild-mental/ax-wave-personal-brand-wildmental/blob/main/worksheet-template/worksheet.md
 [ws-start]: https://github.com/wild-mental/ax-wave-personal-brand-wildmental/tree/main/worksheet-template

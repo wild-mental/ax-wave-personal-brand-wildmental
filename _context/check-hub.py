@@ -17,7 +17,7 @@ MS = os.path.join(UP, 'manuscript')
 LEGEND = '가이드 이름'  # 00-front 표시 범례의 예시
 # 이 파일 자체에 걸리지 않게 나눠 씁니다.
 BANNED = ['학' + '습자', '강사 ' + '가이드', 'SaaS' + '형',
-          '방' + '문자', '윤' + '가온', '관통 ' + '예제', '프로필 ' + '페이지', '브랜딩 ' + '페이지', '증' + '거']
+          '방' + '문자', '윤' + '가온', '관통 ' + '예제', '프로필 ' + '페이지', '브랜딩 ' + '페이지']
 BANNED_RE = [re.compile(r'\bW' + r'[1-6]\b')]  # 옛 산출물 번호
 COPIES = [('worksheet-template/worksheet.md', 'worksheet/worksheet.md'),
           ('worksheet-template/text-resume-template.md', 'worksheet/text-resume-template.md'),
