@@ -65,7 +65,7 @@ for g in registry:
     say(h1.get(g['title']) == [f'guides/{g["slug"]}.md'], f'guides.json slug {g["slug"]} ↔ 제목 일치')
 
 # 2. 상대 링크
-pages = ['README.md', 'pre-course-notice.md', 'worksheet-template/README.md', 'guides/images/README.md']
+pages = ['README.md', 'pre-course-notice.md', 'day1-work-guide.md', 'worksheet-template/README.md', 'guides/images/README.md']
 pages += [os.path.relpath(f, HUB) for f in sorted(glob.glob(os.path.join(HUB, 'guides', '*.md')) + glob.glob(os.path.join(HUB, 'help', '*.md')))]
 n_links = 0
 for p in pages:

@@ -19,6 +19,7 @@
 | 3 · 44 · 49 | 사전 안내 (GitHub 계정, Claude Code 데스크톱 앱, Node.js와 Vercel CLI 로그인, 이미지 생성 AI 계정) | `pre-course-notice.md` | 작성 |
 | 3 · 9~47 · 49 | 프롬프트 킷 (지시문 17개, 이름으로 찾음) | `kits/claude-code-prompts.md` | 작성 (사본) |
 | — | 백유림 데모 사이트 (규격 §13 「백유림 데모 스냅샷 링크를 더한다」) | `README.md` 「내려받고 여는 자료」 마지막 줄 | 자리 (공개 후 주소 추가) |
+| — | (인쇄본에 없음) Day 1 진행 순서와 review-wild · ask-wild 보내기 | `day1-work-guide.md` (README Day 1 안내 줄) | 작성 (2026-12-09) |
 
 ## 2. 온라인 가이드 9개 (`→ 온라인 가이드: 「이름」`, 교재 20곳)
 
