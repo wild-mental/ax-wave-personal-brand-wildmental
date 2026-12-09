@@ -82,8 +82,9 @@
 | 순서 | 판서 | 함께 보면 좋은 절 |
 |---|---|---|
 | 01 | [이력서 초안 텍스트 작성하기 · 강한 일화로 셀프인터뷰 쿠셔닝하기][class-notes-01] — 지원할 회사의 팀과 채용 공고 속 일이 가진 업의 본질 보기, 포트폴리오를 수행한 작업의 "의미" 중심으로 정리하기, 내 언어로 정리한 생각을 "용어화" "개념화"하기, 약한 일화 다음에 "나라는 사람은 왜 이러는 걸까요?"를 묻고 더 강한 일화로 잇는 순서, 접근성이 높은 오프닝 고르기, 상대에게 꽂아 넣을 메시지 밖의 '나' 정보를 덜어 내는 기준 | 사전 과제 텍스트 이력서 · 1.3 「자기 이해 노트」 |
-| 02 | [상품 서비스로서의 나 발굴하기 · 메인 슬로건 추출하기 워밍업 & 사전 브레인스토밍][class-notes-02] — 나를 만날 면접관 · 사수의 하루에서 나를 떠올리기, 내가 가장 큰 부가가치를 줄 집단과 잘 맞는 팀 분위기 그려 보기, 차별성은 일화 속 "내가" 한 다른 행동에서 나온다는 것, 외모 · 성격 · 태도 · 능력으로 내가 제공하는 가치 키워드 뽑기, 초년생(3년차까지) 메인 슬로건의 두 줄 구조, 키워드와 프로젝트에서 슬로건을 유도한 예시 세 가지 | 1.4 「상품으로서의 나」 · 1.5 「계층별 슬로건 표」 |
+| 02 | [상품 서비스로서의 나 발굴하기 · 메인 슬로건 추출하기 워밍업 & 사전 브레인스토밍][class-notes-02] — 나를 만날 면접관 · 사수의 하루에서 나를 떠올리기, 내가 가장 큰 부가가치를 줄 집단과 잘 맞는 팀 분위기 그려 보기, 차별성은 일화 속 "내가" 한 다른 행동에서 나온다는 것, 외모 · 성격 · 태도 · 능력으로 내가 제공하는 가치 키워드 뽑기, 초년생(3년차까지) 메인 슬로건의 두 줄 구조 | 1.4 「상품으로서의 나」 · 1.5 「계층별 슬로건 표」 |
 | 03 | [개인 브랜딩의 타게팅이 날카로워야 하는 이유][class-notes-03] — 뿌리는 스타일의 이력서와 타게팅이 명확한 이력서의 차이, "이미 날카로워져 있어야지만 메시지가 매력적이다" | 1.7 「청자와 관계 카드」 |
+| 04 | [슬로건 뽑기 예시][class-notes-04] — 수강생 세 사람의 가치 키워드와 프로젝트를 함께 놓고 슬로건을 유도한 과정, 슬로건은 문장을 직접 뽑는 것이 아니라 의미 요소를 구성해서 유도한다는 것 | 1.5 「계층별 슬로건 표」 |
 
 판서 기록은 중심 예제 백유림으로 실습한 저장소에 있습니다. 슬로건 예시는 의미 요소를 묶어 슬로건을 유도하는 과정을 보여 주는 본보기이지 정답이 아닙니다. 여러분의 키워드와 경험으로 다시 뽑아 보세요.
 
@@ -143,7 +144,7 @@
 | 2026-11-22 | 자료실을 열었습니다. 교재 매칭표, 사전 안내, 온라인 가이드 9개, 도움말 3개(막혔을 때 모음 · 다른 AI 코딩 도구로 할 때 · Windows 사용자 메모), 워크시트 원본 · 텍스트 이력서 양식 · 백유림 작성 예, 프롬프트 킷을 올렸습니다 |
 | 2026-11-30 | 지시문 전체 문장을 모은 자료의 이름을 「프롬프트 킷」으로 바꿨습니다. 교재의 「지시문 킷」과 같은 자료이고, 주소와 지시문 이름은 그대로입니다 |
 | 2026-12-09 | 「[Day 1 오전 오후 작업 진행 가이드](day1-work-guide.md)」를 더했습니다. Day 1의 시각별 할 일, 오전 review-wild로 자기 객관화 문장 3가지 이상의 버전 보내기, 오후 히스토리 및 증거자료를 샅샅이 뒤져 홍보용 재료를 확보하기와 ask-wild로 전략적인 고민 보내기를 정리했습니다 |
-| 2026-12-09 | Day 1 표 아래에 「[개인 브랜딩 전방위 재료 및 슬로건 추출하기 가이드][class-notes]」를 연결했습니다. 수업 중 판서 세 가지(이력서 초안과 일화 셀프인터뷰 쿠셔닝 · 상품 서비스로서의 나 발굴과 메인 슬로건 추출 워밍업 · 날카로운 타게팅)를 절별로 안내합니다 |
+| 2026-12-09 | Day 1 표 아래에 「[개인 브랜딩 전방위 재료 및 슬로건 추출하기 가이드][class-notes]」를 연결했습니다. 수업 중 판서 네 가지(이력서 초안과 일화 셀프인터뷰 쿠셔닝 · 상품 서비스로서의 나 발굴과 메인 슬로건 추출 워밍업 · 날카로운 타게팅 · 슬로건 뽑기 예시)를 절별로 안내합니다 |
 
 [ws]: https://github.com/wild-mental/ax-wave-personal-brand-wildmental/blob/main/worksheet-template/worksheet.md
 [ws-start]: https://github.com/wild-mental/ax-wave-personal-brand-wildmental/tree/main/worksheet-template
@@ -154,3 +155,4 @@
 [class-notes-01]: https://github.com/wild-mental/ax-wave-personal-brand-site-demo/blob/main/class-notes/day1-01-anecdote-self-interview-cushioning.md
 [class-notes-02]: https://github.com/wild-mental/ax-wave-personal-brand-site-demo/blob/main/class-notes/day1-02-main-slogan-warmup-brainstorm.md
 [class-notes-03]: https://github.com/wild-mental/ax-wave-personal-brand-site-demo/blob/main/class-notes/day1-03-afternoon-opening-sharp-targeting.md
+[class-notes-04]: https://github.com/wild-mental/ax-wave-personal-brand-site-demo/blob/main/class-notes/day1-04-slogan-extraction-cases.md
