@@ -111,6 +111,15 @@
 | 3.5 | 46 | [콘텐츠 발행 가이드](guides/content-publishing-guide.md) | [워크시트][ws] 「4주 운영 메모」 · [프롬프트 킷][kit] 「글감 후보 지시문」 |
 | 3.6 | 47 | — | 공개 주소로 발표 · 하루를 마칠 때 저장소에 올리기 |
 
+오늘 수업 중 화면에 적은 목표와 점검 기준은 「[브랜딩 사이트 시각화 재료 정리 상세 가이드][class-notes-d3-02]」를 비롯해 판서 그대로 모아 두었습니다. 시각화 전략에 따라 프로토타입을 만들기 전에 1.6절부터 1.8절까지 다시 점검할 때 펼쳐 보세요.
+
+| 순서 | 판서 | 함께 보면 좋은 절 |
+|---|---|---|
+| 01 | [3일차 작업 개요][class-notes-d3-01] — 오전에는 짝 피드백 주고받기, 시각화 전략에 따라서 프로토타입 생성, 뼈대 사이트에 올라간 콘텐츠 다듬기 시작. 오후에는 배포(Vercel 가입), 개인 도메인 달기, 공개 게시물 섹션을 만들어 포스팅 · 뉴스레터를 내 이름으로 내보내기 | 3.1 오늘의 순서 · 3.3 「공개 확인 기록」 · 3.4 콘텐츠 발행 |
+| 02 | [브랜딩 사이트 시각화 재료 정리 상세 가이드][class-notes-d3-02] — 1.6 맨 왼쪽 슬로건에 따른 근거가 충분한지, "내가 원하는 결과물에 '직결되는' 의사결정을 충분히 했는가?"를 grip-it 인터뷰로 점검하기(문항 수를 정하고, 관련 질문 · 사소한 질문은 묶어서), 1.7 청자와의 관계는 관계의 내부를 서술하는 것, 1.8 상단 섹션 인상을 타겟 또는 나의 아이덴티티 핵심 요소 1~2가지로 앵커링하고 대표 프로젝트 하나를 이해하기 쉽게 · 매력적으로 들리게 · 임팩트가 느껴지게 먼저 다듬기 | 1.6 「근거자료 연결표」 · 1.7 「청자와 관계 카드」 · 1.8 「순서와 시각화 전략표」 |
+
+판서 아래에는 중심 예제 백유림의 저장소에서 같은 기준으로 해 본 결과를 표로 붙였습니다. 따라 할 정답이 아니라 본보기입니다. 여러분의 슬로건과 대표 프로젝트로 다시 점검해 보세요.
+
 ## 도움말
 
 | 무엇 | 언제 |
@@ -145,6 +154,7 @@
 | 2026-11-30 | 지시문 전체 문장을 모은 자료의 이름을 「프롬프트 킷」으로 바꿨습니다. 교재의 「지시문 킷」과 같은 자료이고, 주소와 지시문 이름은 그대로입니다 |
 | 2026-12-09 | 「[Day 1 오전 오후 작업 진행 가이드](day1-work-guide.md)」를 더했습니다. Day 1의 시각별 할 일, 오전 review-wild로 자기 객관화 문장 3가지 이상의 버전 보내기, 오후 히스토리 및 증거자료를 샅샅이 뒤져 홍보용 재료를 확보하기와 ask-wild로 전략적인 고민 보내기를 정리했습니다 |
 | 2026-12-09 | Day 1 표 아래에 「[개인 브랜딩 전방위 재료 및 슬로건 추출하기 가이드][class-notes]」를 연결했습니다. 수업 중 판서 네 가지(이력서 초안과 일화 셀프인터뷰 쿠셔닝 · 상품 서비스로서의 나 발굴과 메인 슬로건 추출 워밍업 · 날카로운 타게팅 · 슬로건 뽑기 예시)를 절별로 안내합니다 |
+| 2026-12-11 | Day 3 표 아래에 수업 중 판서 두 가지(3일차 작업 개요 · 「[브랜딩 사이트 시각화 재료 정리 상세 가이드][class-notes-d3-02]」)를 연결했습니다 |
 
 [ws]: https://github.com/wild-mental/ax-wave-personal-brand-wildmental/blob/main/worksheet-template/worksheet.md
 [ws-start]: https://github.com/wild-mental/ax-wave-personal-brand-wildmental/tree/main/worksheet-template
@@ -156,3 +166,5 @@
 [class-notes-02]: https://github.com/wild-mental/ax-wave-personal-brand-site-demo/blob/main/class-notes/day1-02-main-slogan-warmup-brainstorm.md
 [class-notes-03]: https://github.com/wild-mental/ax-wave-personal-brand-site-demo/blob/main/class-notes/day1-03-afternoon-opening-sharp-targeting.md
 [class-notes-04]: https://github.com/wild-mental/ax-wave-personal-brand-site-demo/blob/main/class-notes/day1-04-slogan-extraction-cases.md
+[class-notes-d3-01]: https://github.com/wild-mental/ax-wave-personal-brand-site-demo/blob/main/class-notes/day3-01-day3-work-overview.md
+[class-notes-d3-02]: https://github.com/wild-mental/ax-wave-personal-brand-site-demo/blob/main/class-notes/day3-02-visual-materials-detail-guide.md
